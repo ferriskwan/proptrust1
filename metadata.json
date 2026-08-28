@@ -1,0 +1,6 @@
+{
+  "name": "PropTrust",
+  "description": "An application to facilitate buyers and sellers of HDB flats to transact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
